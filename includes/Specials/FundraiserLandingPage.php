@@ -12,9 +12,9 @@ namespace MediaWiki\Extension\FundraiserLandingPage\Specials;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\Parser\Parser;
 use MediaWiki\Parser\ParserOptions;
+use MediaWiki\Skin\SkinFactory;
 use MediaWiki\SpecialPage\UnlistedSpecialPage;
 use MediaWiki\Title\Title;
-use SkinFactory;
 
 class FundraiserLandingPage extends UnlistedSpecialPage {
 	public function __construct( private readonly SkinFactory $skinFactory ) {

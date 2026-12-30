@@ -5,7 +5,7 @@ namespace MediaWiki\Extension\FundraiserLandingPage;
 use MediaWiki\Extension\FundraiserLandingPage\Specials\FundraiserLandingPage;
 use MediaWiki\Output\OutputPage;
 use MediaWiki\Parser\Parser;
-use Skin;
+use MediaWiki\Skin\Skin;
 
 class Hooks {
 	/**
